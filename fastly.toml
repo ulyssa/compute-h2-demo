@@ -1,0 +1,15 @@
+# This file describes a Fastly Compute package. To learn more visit:
+# https://www.fastly.com/documentation/reference/compute/fastly-toml
+
+authors = []
+cloned_from = "https://github.com/fastly/compute-starter-kit-rust-empty"
+description = "Example trailers demo"
+language = "rust"
+manifest_version = 3
+name = "compute-h2-demo"
+service_id = "5un9ueabxSAVqrs8oHdsUT"
+
+[local_server]
+
+[scripts]
+  build = "cargo build --profile release"
